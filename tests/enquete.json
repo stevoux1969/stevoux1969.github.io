@@ -1,0 +1,3 @@
+{ "recherches": ["vidange boîte de vitesse Clio 5", "huile boîte manuelle Clio 5 remplacement", "Clio 5 gearbox oil change"],
+  "direct": [{ "q": "vidange boite de vitesse manuelle Clio 5", "ordre": "relevance", "duree": "any" }],
+  "videosParRecherche": 15, "commentaires": 40 }
