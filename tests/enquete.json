@@ -1,6 +1,0 @@
-{
-  "recherches": ["Mark Tilbury Claude", "started from zero following only Claude advice"],
-  "direct": [{ "q": "je suis reparti de zéro en suivant uniquement les conseils de Claude", "ordre": "relevance", "duree": "any" }],
-  "videosParRecherche": 10,
-  "commentaires": 30
-}
