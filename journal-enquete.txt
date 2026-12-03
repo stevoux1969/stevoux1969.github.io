@@ -1,0 +1,9 @@
+
+added 2 packages in 1s
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
+Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1255
+recherche "Mark Tilbury Claude" -> YouTube : 82 (dont 32 en plus, de 4 à 20 min) · PeerTube : 15 · iFixit : 0 · Wikibooks : 0 · Stack Exchange : 0 🎟️ YouTube : il te reste environ 39 recherches aujourd'hui. 26 affichée(s) · masquées : 57 hors-sujet, 1 dans une autre langue, 9 douteuses (avis surtout négatifs), 4 en trop de la même c
+recherche "started from zero following only Claude advice" -> YouTube : 117 (dont 29 en plus, de 4 à 20 min) · PeerTube : 27 · iFixit : 0 · Wikibooks : 1 · Stack Exchange : 6 Aussi cherché en anglais : « Started from scratch, following only Claude's advice. » (YouTube aussi : peu de bons tutos en français) 🎟️ YouTube : il te reste environ 38 recherches aujour
+terminé : 2 recherche(s), 1 directe(s), 30 vidéo(s), 0 page(s), 0 erreur(s)
+code de sortie : 0
