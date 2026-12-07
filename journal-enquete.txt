@@ -1,0 +1,10 @@
+
+added 2 packages in 2s
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
+Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1255
+recherche "meilleure IA clip musical" -> YouTube : 112 (dont 21 en plus, de 4 à 20 min) · PeerTube : 30 · iFixit : 0 · Wikibooks : 2 · Stack Exchange : 0 Aussi cherché en anglais : « Best AI Music Video » (YouTube aussi : peu de bons tutos en français) 🎟️ YouTube : il te reste environ 38 recherches aujourd'hui. 45 affichée(s) · masquées :
+recherche "créer un clip pour sa chanson avec l'IA" -> YouTube : 68 (dont 18 en plus, de 4 à 20 min) · PeerTube : 30 · iFixit : 0 · Wikibooks : 2 · Stack Exchange : 5 Aussi cherché en anglais : « Create a music video for your song with AI » (sauf sur YouTube : assez de bons tutos en français) 🎟️ YouTube : il te reste environ 38 recherches aujourd'hui. 
+recherche "AI music video generator" -> YouTube : 56 (dont 6 en plus, de 4 à 20 min) · PeerTube : 15 · iFixit : 0 · Wikibooks : 3 · Stack Exchange : 0 🎟️ YouTube : il te reste environ 37 recherches aujourd'hui. 52 affichée(s) · masquées : 3 hors-sujet, 8 douteuses (avis surtout négatifs), 11 en trop de la même chaîne
+terminé : 3 recherche(s), 1 directe(s), 44 vidéo(s), 0 page(s), 0 erreur(s)
+code de sortie : 0
