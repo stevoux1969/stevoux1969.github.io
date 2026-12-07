@@ -1,0 +1,7 @@
+{
+  "recherches": ["meilleure IA clip musical", "créer un clip pour sa chanson avec l'IA", "AI music video generator"],
+  "direct": [{ "q": "best AI music video generator for your own song", "ordre": "relevance", "depuis": "2026-06-07", "duree": "any" }],
+  "videosParRecherche": 15,
+  "commentaires": 40,
+  "pages": []
+}
