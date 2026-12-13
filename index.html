@@ -4279,7 +4279,7 @@ function renderAdminGroupeJour(){
       users.forEach(u=>{
         const checked=inscrits.includes(u.prenom)?'checked':'';
         html+=`<div class="inscrire-beneficiaire-row">
-          <span class="inscrire-beneficiaire-name">${u.prenom}</span>
+          <span class="inscrire-beneficiaire-name">${esc(u.prenom)}</span>
           <input type="checkbox" class="inscrire-checkbox" data-uid="${u.uid}" data-key="${atelierKey}" ${checked}>
         </div>`;
       });
